@@ -4103,6 +4103,8 @@ Christopher Kohlhoff*
 
 * [22 Free Data Science Books](https://www.wzchen.com/data-science-books)
 
+* [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) by *BotsTest* - A curated list of robot-learning tools, datasets, benchmarks, and hardware.
+
 * [Awesome Math Books](https://github.com/valeman/Awesome_Math_Books)
 
 * [Become a Programmer, Motherfucker](http://programming-motherfucker.com/become.html) - A list of free programming books.
